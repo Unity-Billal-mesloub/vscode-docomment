@@ -6,7 +6,7 @@ Generate XML documentation comments for Visual Studio Code.
 
 ## Deprecated Announcement
 
-`C# for Visual Studio Code (powered by OmniSharp)` now officially supports the documentation comment from [v1.23.8](https://github.com/OmniSharp/omnisharp-vscode/releases/tag/v1.23.8) (December 18th, 2020). You can use the official one by turning on `Editor: Format On Type`.
+`C# for Visual Studio Code (powered by OmniSharp)` now officially supports the documentation comment from [v1.23.8](https://github.com/Unity-Billal-mesloub/omnisharp-vscode/releases/tag/v1.23.8) (December 18th, 2020). You can use the official one by turning on `Editor: Format On Type`.
 
 ~~This extension will be deprecated in the future. Thanks to the users who have supported me so far.~~
 2023/3/11 No features will be added, but only maintenance of the library will continue at the user's request.
@@ -115,7 +115,7 @@ When `DocumentationFile` compiler option was specified, but one or more construc
 Clone a copy of the repo:
 
 ```
-git clone https://github.com/kasecato/vscode-docomment.git
+git clone https://github.com/Unity-Billal-mesloub/vscode-docomment.git
 ```
 
 ### Building the code
@@ -137,13 +137,6 @@ when changes are saved.
 
 ## Contributors
 
-* [@kasecato](https://github.com/kasecato)
-* [@ivanz](https://github.com/ivanz)
-* [@PJB3005](https://github.com/PJB3005)
-* [@Acid147](https://github.com/Acid147)
-* [@doggy8088](https://github.com/doggy8088)
+* [@Unity-Billal-mesloub](https://github.com/Unity-Billal-mesloub)
 
 
-## License
-
-This extension is [licensed under the MIT License](LICENSE.txt).
